@@ -15,8 +15,8 @@ export const useAuth = () => useContext(AuthContext);
 const mealImages = {
   pasta: 'https://www.themealdb.com/images/media/meals/llcbn01574260722.jpg',
   paneer: 'https://www.themealdb.com/images/media/meals/xxpqsy1511452222.jpg',
-  biryani: 'https://www.themealdb.com/images/media/meals/wyxwsp1486979827.jpg',
-  cake: 'https://www.themealdb.com/images/media/meals/xqutxs1487427654.jpg',
+  biryani: 'https://thecomfypot.com/wp-content/uploads/2025/06/Restaurant_Style_Vegetable_Biryani_1.webp',
+  cake: 'https://itsonly.recipes/images/recipeimages/rich-dark-chocolate-lava-cake.webp',
   salad: 'https://www.themealdb.com/images/media/meals/1543773506.jpg',
   soup: 'https://www.themealdb.com/images/media/meals/llcbn01574260722.jpg'
 };
